@@ -1,5 +1,4 @@
+models/
+COVID-19_Radiography_Dataset/
 __pycache__/
 *.pyc
-venv/
-.env
- COVID-19_Radiography_Dataset/
